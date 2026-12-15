@@ -461,6 +461,56 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   color: var(--ink-soft);
 }
 
+.detail-desc {
+  margin: 0 8px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+  letter-spacing: .4px;
+  color: #33475c;
+  white-space: pre-line;
+}
+.price-box {
+  margin: 0 8px 22px;
+  border: 1.5px solid #cfe0ef;
+  border-radius: 12px;
+  padding: 14px 16px;
+  background: #f5faff;
+}
+.price-title {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  color: var(--accent);
+}
+.price-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.price-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #33475c;
+  border-bottom: 1px dashed #c6d9ea;
+  padding-bottom: 8px;
+}
+.price-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.price-list .price-qty {
+  color: var(--accent);
+  font-weight: 800;
+}
+
 .size-list {
   list-style: none;
   margin: 0 8px;
@@ -676,6 +726,11 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
           </div>
           <h2 class="detail-name" id="detailName"></h2>
           <p class="detail-cat" id="detailCat"></p>
+          <p class="detail-desc" id="detailDesc" hidden></p>
+          <div class="price-box" id="detailPrices" hidden>
+            <p class="price-title">PRECIOS POR CANTIDAD</p>
+            <ul class="price-list" id="detailPriceList"></ul>
+          </div>
           <ul class="size-list" id="detailSizes"></ul>
         </article>
       </div>
@@ -917,6 +972,35 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
     $("detailName").textContent = p.name;
     $("detailCat").textContent = p.catLabel || "";
+
+    const descEl = $("detailDesc");
+    if (p.desc) {
+      descEl.textContent = p.desc;
+      descEl.hidden = false;
+    } else {
+      descEl.textContent = "";
+      descEl.hidden = true;
+    }
+
+    const priceBox = $("detailPrices");
+    const priceUl = $("detailPriceList");
+    priceUl.innerHTML = "";
+    if (Array.isArray(p.prices) && p.prices.length) {
+      p.prices.forEach((pr) => {
+        const li = document.createElement("li");
+        const q = document.createElement("span");
+        q.className = "price-qty";
+        q.textContent = pr.qty || "";
+        const v = document.createElement("span");
+        v.textContent = pr.price || "";
+        li.appendChild(q);
+        li.appendChild(v);
+        priceUl.appendChild(li);
+      });
+      priceBox.hidden = false;
+    } else {
+      priceBox.hidden = true;
+    }
 
     const ul = $("detailSizes");
     ul.innerHTML = "";
