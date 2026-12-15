@@ -557,7 +557,35 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   text-align: center;
   font-size: 12px;
   letter-spacing: 1.2px;
-  padding: 18px 14px;
+  padding: 18px 14px 76px;
+}
+
+/* ---------- Burbuja de WhatsApp ---------- */
+.wa-bubble {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: .8px;
+  padding: 12px 18px 12px 13px;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .35);
+  transition: background .15s;
+}
+.wa-bubble:hover { background: #1ebe5b; }
+.wa-bubble svg { width: 28px; height: 28px; flex: none; }
+@media (max-width: 420px) {
+  .wa-bubble { padding: 13px; gap: 0; }
+  .wa-bubble span { display: none; }
+  .wa-bubble svg { width: 32px; height: 32px; }
 }
 
 @media (min-width: 700px) {
@@ -685,6 +713,12 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     <footer class="footer">
       <p>MARANATHA SPORT · Catálogo de productos</p>
     </footer>
+
+    <!-- Burbuja de WhatsApp -->
+    <a class="wa-bubble" id="waBubble" href="https://wa.me/5491166695180" target="_blank" rel="noopener" aria-label="Comprar por WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.4-2.3c1.9 1 4 1.6 6.2 1.6h.4c6.6 0 12-5.3 12-11.9C30 8.3 22.6 3 16 3zm0 21.8h-.3c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.4 1.4 1.4-4.2-.3-.4c-1.3-1.8-2-3.9-2-6.1C4.6 8.6 9.7 5 16 5s10.5 4.1 10.5 9.9-4.6 9.9-10.5 9.9zm6-7.4c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.9 5.2.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
+      <span>COMPRAR</span>
+    </a>
   `;
 
   /* ==========================================================
@@ -747,6 +781,15 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     if (Array.isArray(p.media) && p.media.length) return p.media;
     if (p.img) return [{ src: p.img }];
     return [];
+  }
+
+  /* ---------- WhatsApp ---------- */
+  function updateWhatsApp(productName) {
+    const numero = String(window.WHATSAPP || "5491166695180").replace(/\D/g, "");
+    const texto = productName
+      ? `Hola MARANATHA SPORT, quiero comprar: ${productName}`
+      : "Hola MARANATHA SPORT, quiero hacer una consulta.";
+    $("waBubble").href = `https://wa.me/${numero}?text=${encodeURIComponent(texto)}`;
   }
 
   /* ---------- Menú lateral ---------- */
@@ -815,6 +858,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
       catalogView.hidden = false;
       renderCatalog(info.filter, "");
     }
+    updateWhatsApp(null);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -890,6 +934,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     sizeTableView.hidden = true;
     detailView.hidden = false;
     searchbar.hidden = true;
+    updateWhatsApp(p.name);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -972,6 +1017,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
       detailView.hidden = true;
       catalogView.hidden = false;
       heroTitle.textContent = "BUSCAR PRODUCTOS";
+      updateWhatsApp(null);
       searchInput.focus();
       renderCatalog(null, searchInput.value);
     } else {
