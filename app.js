@@ -198,14 +198,26 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 
 /* ---------- Portada ---------- */
 .hero {
-  background:
-    linear-gradient(135deg, rgba(255,255,255,.06) 0%, transparent 40%),
+  --fondo: none;
+  background-color: #2a2e33;
+  background-image:
+    linear-gradient(180deg, rgba(8, 10, 14, .28) 0%, rgba(8, 10, 14, .62) 100%),
+    var(--fondo),
     linear-gradient(180deg, #3a3f45 0%, #2a2e33 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #fff;
   text-align: center;
   padding: 54px 20px 58px;
   position: relative;
   overflow: hidden;
+}
+.hero.con-fondo {
+  min-height: 48vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .hero::before,
 .hero::after {
@@ -216,6 +228,9 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 }
 .hero::before { width: 260px; height: 420px; top: -160px; left: -80px; }
 .hero::after { width: 320px; height: 420px; bottom: -220px; right: -90px; }
+.hero.con-fondo::before,
+.hero.con-fondo::after { display: none; }
+.hero.con-fondo h1 { text-shadow: 0 3px 14px rgba(0, 0, 0, .7); }
 
 .hero h1 {
   position: relative;
@@ -600,6 +615,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
         <li><a href="#" data-cat="g5">ZAPATILLAS G5</a></li>
         <li><a href="#" data-cat="ojotas">OJOTAS/SANDALIAS</a></li>
         <li><a href="#" data-cat="indumentaria">INDUMENTARIA</a></li>
+        <li><a href="#" data-cat="remeras">REMERAS CRISTIANAS</a></li>
         <li><a href="#" data-cat="tendencia">PRODUCTOS TENDENCIA</a></li>
       </ul>
       <p class="drawer-foot">Catálogo MARANATHA SPORT</p>
@@ -690,6 +706,22 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   let currentCat = "inicio";
   let gallery = { items: [], index: 0 };
 
+  /* ---------- Fondo de la portada (PC y Android) ---------- */
+  function applyFondo() {
+    const f = window.FONDO || {};
+    const esMovil = window.matchMedia("(max-width: 767px)").matches;
+    const url = esMovil ? (f.movil || f.pc) : (f.pc || f.movil);
+    if (url) {
+      hero.classList.add("con-fondo");
+      hero.style.setProperty("--fondo", `url("${url}")`);
+    } else {
+      hero.classList.remove("con-fondo");
+      hero.style.removeProperty("--fondo");
+    }
+  }
+  applyFondo();
+  window.addEventListener("resize", applyFondo);
+
   /* ---------- Fotos y videos ---------- */
   function mediaType(item) {
     if (item.type) return item.type; // "image" o "video" si se quiere forzar
@@ -752,6 +784,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     g5: { title: "ZAPATILLAS G5", filter: "g5" },
     ojotas: { title: "OJOTAS / SANDALIAS", filter: "ojotas" },
     indumentaria: { title: "INDUMENTARIA", filter: "indumentaria" },
+    remeras: { title: "REMERAS CRISTIANAS", filter: "remeras" },
     tendencia: { title: "PRODUCTOS TENDENCIA", filter: "tendencia" }
   };
 
