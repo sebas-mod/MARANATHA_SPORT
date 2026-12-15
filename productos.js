@@ -154,15 +154,32 @@ window.PRODUCTOS = [
     ]
   },
   {
-    id: "dunk-adulto",
-    name: "DUNK ADULTO",
+    id: "dunk-negra-adulto",
+    name: "DUNK NEGRA ADULTO",
     cat: "adulto",
-    catLabel: 'Zapatillas BR · Adulto',
+    catLabel: "Zapatillas BR · Adulto",
     tag: "Adulto",
     media: [
-      // Nike Dunk negra y blanca (con abrojo)
-      { src: "https://cdn.zass.in/1GArmB9HCS.mp4" },
-      // Nike Dunk celeste y blanca
+      { src: "https://cdn.zass.in/1GArmB9HCS.mp4" }
+    ],
+    sizes: [
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
+      { talla: 32, unidades: 1 },
+      { talla: 33, unidades: 1 }
+    ]
+  },
+  {
+    id: "dunk-celeste-adulto",
+    name: "DUNK CELESTE ADULTO",
+    cat: "adulto",
+    catLabel: "Zapatillas BR · Adulto",
+    tag: "Adulto",
+    media: [
       { src: "https://cdn.zass.in/LHRNaGUJ20.mp4" }
     ],
     sizes: [
@@ -355,8 +372,8 @@ window.PRODUCTOS = [
     ]
   },
   {
-    id: "adilette-premium",
-    name: "ADILETTE CALIDAD SUPER PREMIUM",
+    id: "adilette-premium-negra",
+    name: "ADILETTE CALIDAD SUPER PREMIUM NEGRA",
     cat: "ojotas",
     catLabel: "Ojotas / Sandalias",
     tag: "BAJAMOS LOS PRECIOS",
@@ -370,11 +387,41 @@ window.PRODUCTOS = [
       { qty: "50x", price: "$10.000 C/u" }
     ],
     media: [
-      // Adidas Adilette NEGRA (foto + videos)
+      // Adidas Adilette negra: foto + videos
       { src: "https://cdn.zass.in/IUxGpaagLz.jpg" },
       { src: "https://cdn.zass.in/mpMLfkBG0d.mp4" },
-      { src: "https://cdn.zass.in/WWqFCs0fbN.mp4" },
-      // Adidas Adilette BLANCA (2 fotos)
+      { src: "https://cdn.zass.in/WWqFCs0fbN.mp4" }
+    ],
+    sizes: [
+      { talla: 35, unidades: 1 },
+      { talla: 36, unidades: 1 },
+      { talla: 37, unidades: 1 },
+      { talla: 38, unidades: 1 },
+      { talla: 39, unidades: 1 },
+      { talla: 40, unidades: 1 },
+      { talla: 41, unidades: 1 },
+      { talla: 42, unidades: 1 },
+      { talla: 43, unidades: 1 },
+      { talla: 44, unidades: 1 }
+    ]
+  },
+  {
+    id: "adilette-premium-blanca",
+    name: "ADILETTE CALIDAD SUPER PREMIUM BLANCA",
+    cat: "ojotas",
+    catLabel: "Ojotas / Sandalias",
+    tag: "BAJAMOS LOS PRECIOS",
+    desc: "SUPER LIVIANAS Y CÓMODAS 🔥🤯\nDEL 35 AL 44",
+    prices: [
+      { qty: "1x", price: "$16.000" },
+      { qty: "3x", price: "$14.000 C/u" },
+      { qty: "6x", price: "$13.000 C/u" },
+      { qty: "12x", price: "$12.500 C/u" },
+      { qty: "24x", price: "$11.500 C/u" },
+      { qty: "50x", price: "$10.000 C/u" }
+    ],
+    media: [
+      // Adidas Adilette blanca: 2 fotos
       { src: "https://cdn.zass.in/OTL4oJuOTj.jpg" },
       { src: "https://cdn.zass.in/X8SDpSENFo.jpg" }
     ],
