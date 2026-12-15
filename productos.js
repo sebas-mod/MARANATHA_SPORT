@@ -157,14 +157,17 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niño",
     tag: "Niño",
     media: [
-      { src: "https://cdn.zass.in/jgneMLLKwk.jpg" }
-      // Niño: reemplaza EJEMPLO["nino-air"] por la foto o URL de la zapatilla negra y blanca
+      // Nike negra y blanca: foto + video
+      { src: "https://cdn.zass.in/jgneMLLKwk.jpg" },
+      { src: "https://cdn.zass.in/1GArmB9HCS.mp4" }
     ],
     sizes: [
-      { talla: 28, unidades: 2 },
-      { talla: 29, unidades: 2 },
-      { talla: 30, unidades: 2 },
-      { talla: 31, unidades: 2 },
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
       { talla: 32, unidades: 1 },
       { talla: 33, unidades: 1 }
     ]
@@ -176,14 +179,39 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niña",
     tag: "Niña",
     media: [
-      { src: "https://cdn.zass.in/FUrLefL3Wc.jpg" }
-      // Niña: reemplaza EJEMPLO["nina-pink"] por la foto o URL de la zapatilla rosa y blanca
+      // Nike Dunk rosa y blanca: foto + video de la Dunk celeste
+      { src: "https://cdn.zass.in/FUrLefL3Wc.jpg" },
+      { src: "https://cdn.zass.in/LHRNaGUJ20.mp4" }
     ],
     sizes: [
-      { talla: 28, unidades: 2 },
-      { talla: 29, unidades: 2 },
-      { talla: 30, unidades: 2 },
-      { talla: 31, unidades: 2 },
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
+      { talla: 32, unidades: 1 },
+      { talla: 33, unidades: 1 }
+    ]
+  },
+  {
+    id: "nb-530-nino",
+    name: "NEW BALANCE 530 NIÑO",
+    cat: "ninos",
+    catLabel: "Zapatillas BR · Niño",
+    tag: "Nuevo",
+    media: [
+      // New Balance blanca y plateada: video
+      { src: "https://cdn.zass.in/fcwQDcWLay.mp4" }
+      // https://cdn.zass.in/sF7DaP37jG.mp4 es el mismo video repetido; no hace falta cargarlo dos veces
+    ],
+    sizes: [
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
       { talla: 32, unidades: 1 },
       { talla: 33, unidades: 1 }
     ]
