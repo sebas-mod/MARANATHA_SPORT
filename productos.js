@@ -321,8 +321,35 @@ window.PRODUCTOS = [
       { qty: "50x", price: "$10.000 C/u" }
     ],
     media: [
-      { src: EJEMPLO["adilette-premium"] }
-      // Ojota: reemplaza EJEMPLO["adilette-premium"] por la foto o URL
+      { src: "https://cdn.zass.in/IUxGpaagLz.jpg" },
+      { src: "https://cdn.zass.in/OTL4oJuOTj.jpg" },
+      { src: "https://cdn.zass.in/X8SDpSENFo.jpg" },
+      { src: "https://cdn.zass.in/mpMLfkBG0d.mp4" },
+      { src: "https://cdn.zass.in/WWqFCs0fbN.mp4" }
+    ],
+    sizes: [
+      { talla: 35, unidades: 1 },
+      { talla: 36, unidades: 1 },
+      { talla: 37, unidades: 1 },
+      { talla: 38, unidades: 1 },
+      { talla: 39, unidades: 1 },
+      { talla: 40, unidades: 1 },
+      { talla: 41, unidades: 1 },
+      { talla: 42, unidades: 1 },
+      { talla: 43, unidades: 1 },
+      { talla: 44, unidades: 1 }
+    ]
+  },
+  {
+    id: "ojotas-lacoste",
+    name: "OJOTAS LACOSTE",
+    cat: "ojotas",
+    catLabel: "Ojotas / Sandalias",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/dewCToRGTu.jpg" },
+      { src: "https://cdn.zass.in/h0JKkDiS9H.jpg" },
+      { src: "https://cdn.zass.in/gntN2VoLe3.jpg" }
     ],
     sizes: [
       { talla: 35, unidades: 1 },
