@@ -39,8 +39,8 @@
      };
    ============================================================ */
 window.FONDO = {
-  pc: "",
-  movil: ""
+  pc: "https://cdn.zass.in/CKfxlNROZM.jpg",
+  movil: "https://cdn.zass.in/CKfxlNROZM.jpg"
 };
 
 /* Imágenes de ejemplo (provisionales). No hace falta tocarlas. */
@@ -140,7 +140,7 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niño",
     tag: "Niño",
     media: [
-      { src: EJEMPLO["nino-air"] }
+      { src: "https://cdn.zass.in/jgneMLLKwk.jpg" }
       // Niño: reemplaza EJEMPLO["nino-air"] por la foto o URL de la zapatilla negra y blanca
     ],
     sizes: [
@@ -159,7 +159,7 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niña",
     tag: "Niña",
     media: [
-      { src: EJEMPLO["nina-pink"] }
+      { src: "https://cdn.zass.in/FUrLefL3Wc.jpg" }
       // Niña: reemplaza EJEMPLO["nina-pink"] por la foto o URL de la zapatilla rosa y blanca
     ],
     sizes: [
