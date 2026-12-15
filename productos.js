@@ -151,6 +151,50 @@ window.PRODUCTOS = [
     ]
   },
   {
+    id: "dunk-adulto",
+    name: "DUNK ADULTO",
+    cat: "adulto",
+    catLabel: 'Zapatillas BR · Adulto',
+    tag: "Adulto",
+    media: [
+      // Nike Dunk negra y blanca (con abrojo)
+      { src: "https://cdn.zass.in/1GArmB9HCS.mp4" },
+      // Nike Dunk celeste y blanca
+      { src: "https://cdn.zass.in/LHRNaGUJ20.mp4" }
+    ],
+    sizes: [
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
+      { talla: 32, unidades: 1 },
+      { talla: 33, unidades: 1 }
+    ]
+  },
+  {
+    id: "nb-530-adulto",
+    name: "NEW BALANCE 530 ADULTO",
+    cat: "adulto",
+    catLabel: 'Zapatillas BR · Adulto',
+    tag: "Adulto",
+    media: [
+      // New Balance blanca y plateada
+      { src: "https://cdn.zass.in/fcwQDcWLay.mp4" }
+    ],
+    sizes: [
+      { talla: 26, unidades: 1 },
+      { talla: 27, unidades: 1 },
+      { talla: 28, unidades: 1 },
+      { talla: 29, unidades: 1 },
+      { talla: 30, unidades: 1 },
+      { talla: 31, unidades: 1 },
+      { talla: 32, unidades: 1 },
+      { talla: 33, unidades: 1 }
+    ]
+  },
+  {
     id: "nino-air",
     name: "AIR NIÑO",
     cat: "ninos",
@@ -169,27 +213,7 @@ window.PRODUCTOS = [
       { talla: 33, unidades: 1 }
     ]
   },
-  {
-    id: "dunk-nino",
-    name: "DUNK NIÑO",
-    cat: "ninos",
-    catLabel: "Zapatillas BR · Niño",
-    tag: "Niño",
-    media: [
-      // Nike Dunk negra y blanca con abrojo: video
-      { src: "https://cdn.zass.in/1GArmB9HCS.mp4" }
-    ],
-    sizes: [
-      { talla: 26, unidades: 1 },
-      { talla: 27, unidades: 1 },
-      { talla: 28, unidades: 1 },
-      { talla: 29, unidades: 1 },
-      { talla: 30, unidades: 1 },
-      { talla: 31, unidades: 1 },
-      { talla: 32, unidades: 1 },
-      { talla: 33, unidades: 1 }
-    ]
-  },
+
   {
     id: "nina-pink",
     name: "DUNK NIÑA",
@@ -197,43 +221,19 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niña",
     tag: "Niña",
     media: [
-      // Nike Dunk rosa y blanca: foto + video de la Dunk celeste
-      { src: "https://cdn.zass.in/FUrLefL3Wc.jpg" },
-      { src: "https://cdn.zass.in/LHRNaGUJ20.mp4" }
+      // Nike Dunk rosa y blanca
+      { src: "https://cdn.zass.in/FUrLefL3Wc.jpg" }
     ],
     sizes: [
-      { talla: 26, unidades: 1 },
-      { talla: 27, unidades: 1 },
-      { talla: 28, unidades: 1 },
-      { talla: 29, unidades: 1 },
-      { talla: 30, unidades: 1 },
-      { talla: 31, unidades: 1 },
+      { talla: 28, unidades: 2 },
+      { talla: 29, unidades: 2 },
+      { talla: 30, unidades: 2 },
+      { talla: 31, unidades: 2 },
       { talla: 32, unidades: 1 },
       { talla: 33, unidades: 1 }
     ]
   },
-  {
-    id: "nb-530-nino",
-    name: "NEW BALANCE 530 NIÑO",
-    cat: "ninos",
-    catLabel: "Zapatillas BR · Niño",
-    tag: "Nuevo",
-    media: [
-      // New Balance blanca y plateada: video
-      { src: "https://cdn.zass.in/fcwQDcWLay.mp4" }
-      // https://cdn.zass.in/sF7DaP37jG.mp4 es el mismo video repetido; no hace falta cargarlo dos veces
-    ],
-    sizes: [
-      { talla: 26, unidades: 1 },
-      { talla: 27, unidades: 1 },
-      { talla: 28, unidades: 1 },
-      { talla: 29, unidades: 1 },
-      { talla: 30, unidades: 1 },
-      { talla: 31, unidades: 1 },
-      { talla: 32, unidades: 1 },
-      { talla: 33, unidades: 1 }
-    ]
-  },
+
   {
     id: "g5-runner",
     name: "G5 RUNNER",
