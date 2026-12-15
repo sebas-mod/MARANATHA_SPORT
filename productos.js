@@ -321,54 +321,120 @@ window.PRODUCTOS = [
     ]
   },
   {
-    id: "remera-jesus",
-    name: "REMERA JESÚS ES EL CAMINO",
+    id: "remera-diesel",
+    name: "REMERA DIESEL",
     cat: "remeras",
-    catLabel: "Remeras cristianas",
+    catLabel: "Remeras",
     tag: "Nueva",
     media: [
-      { src: EJEMPLO["remera-jesus"] }
-      // Remera cristiana: reemplaza EJEMPLO["remera-jesus"] por la foto o URL de la remera
-    ],
-    sizes: [
-      { talla: "S", unidades: 2 },
-      { talla: "M", unidades: 3 },
-      { talla: "L", unidades: 2 },
-      { talla: "XL", unidades: 1 }
-    ]
-  },
-  {
-    id: "remera-amor",
-    name: "REMERA DIOS ES AMOR",
-    cat: "remeras",
-    catLabel: "Remeras cristianas",
-    tag: "Nueva",
-    media: [
-      { src: EJEMPLO["remera-amor"] }
-      // Remera cristiana: reemplaza EJEMPLO["remera-amor"] por la foto o URL de la remera
-    ],
-    sizes: [
-      { talla: "S", unidades: 2 },
-      { talla: "M", unidades: 2 },
-      { talla: "L", unidades: 3 },
-      { talla: "XL", unidades: 1 }
-    ]
-  },
-  {
-    id: "remera-fe",
-    name: "REMERA EN CRISTO TODO LO PUEDO",
-    cat: "remeras",
-    catLabel: "Remeras cristianas",
-    tag: "Nueva",
-    media: [
-      { src: EJEMPLO["remera-fe"] }
-      // Remera cristiana: reemplaza EJEMPLO["remera-fe"] por la foto o URL de la remera
+      { src: "https://cdn.zass.in/1BhZyDTNZv.jpg" },
+      { src: "https://cdn.zass.in/b7wQvrXzLc.jpg" },
+      { src: "https://cdn.zass.in/3YjnJWHw5b.jpg" }
     ],
     sizes: [
       { talla: "S", unidades: 1 },
-      { talla: "M", unidades: 2 },
-      { talla: "L", unidades: 2 },
-      { talla: "XL", unidades: 2 }
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-calvin-klein",
+    name: "REMERA CALVIN KLEIN",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/QDoSQuSQuI.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-louis-vuitton",
+    name: "REMERA LOUIS VUITTON",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/qs9m9xTar5.jpg" },
+      { src: "https://cdn.zass.in/FlcS1lBJfv.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-armani",
+    name: "REMERA ARMANI",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/uEOpZ4ayVZ.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-balenciaga",
+    name: "REMERA BALENCIAGA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/gqNwIHFKzd.jpg" },
+      { src: "https://cdn.zass.in/Eapcc4YOKw.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-casablanca",
+    name: "REMERA CASABLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/q1pMw6DM3J.jpg" },
+      { src: "https://cdn.zass.in/mvayteUUsb.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-moncler",
+    name: "REMERA MONCLER",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/zXBzW19S9v.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
     ]
   },
   {
