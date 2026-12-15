@@ -321,11 +321,13 @@ window.PRODUCTOS = [
       { qty: "50x", price: "$10.000 C/u" }
     ],
     media: [
+      // Adidas Adilette NEGRA (foto + videos)
       { src: "https://cdn.zass.in/IUxGpaagLz.jpg" },
-      { src: "https://cdn.zass.in/OTL4oJuOTj.jpg" },
-      { src: "https://cdn.zass.in/X8SDpSENFo.jpg" },
       { src: "https://cdn.zass.in/mpMLfkBG0d.mp4" },
-      { src: "https://cdn.zass.in/WWqFCs0fbN.mp4" }
+      { src: "https://cdn.zass.in/WWqFCs0fbN.mp4" },
+      // Adidas Adilette BLANCA (2 fotos)
+      { src: "https://cdn.zass.in/OTL4oJuOTj.jpg" },
+      { src: "https://cdn.zass.in/X8SDpSENFo.jpg" }
     ],
     sizes: [
       { talla: 35, unidades: 1 },
