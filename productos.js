@@ -157,8 +157,26 @@ window.PRODUCTOS = [
     catLabel: "Zapatillas BR · Niño",
     tag: "Niño",
     media: [
-      // Nike negra y blanca: foto + video
-      { src: "https://cdn.zass.in/jgneMLLKwk.jpg" },
+      // Air Jordan 1 negra y blanca
+      { src: "https://cdn.zass.in/jgneMLLKwk.jpg" }
+    ],
+    sizes: [
+      { talla: 28, unidades: 2 },
+      { talla: 29, unidades: 2 },
+      { talla: 30, unidades: 2 },
+      { talla: 31, unidades: 2 },
+      { talla: 32, unidades: 1 },
+      { talla: 33, unidades: 1 }
+    ]
+  },
+  {
+    id: "dunk-nino",
+    name: "DUNK NIÑO",
+    cat: "ninos",
+    catLabel: "Zapatillas BR · Niño",
+    tag: "Niño",
+    media: [
+      // Nike Dunk negra y blanca con abrojo: video
       { src: "https://cdn.zass.in/1GArmB9HCS.mp4" }
     ],
     sizes: [
