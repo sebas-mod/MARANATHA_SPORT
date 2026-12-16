@@ -17,6 +17,9 @@
 
    CÓMO CAMBIAR UNA TALLA:
      { talla: 34, unidades: 2 }   -> talla 34, 2 unidades
+     Forma corta (1 unidad): 34, 35, 36  o  sizes: [34, 35, 36]
+     Si un talle no tiene stock, no lo pongas (o pon unidades: 0).
+     En la tarjeta se ven solo los talles con stock.
 
    DESCRIPCIÓN Y PRECIOS (opcional, para productos con precio):
      desc: "Texto extra. Separa líneas con \n",

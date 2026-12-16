@@ -9,7 +9,24 @@
 (function () {
   "use strict";
 
-  const PRODUCTS = Array.isArray(window.PRODUCTOS) ? window.PRODUCTOS : [];
+  function normalizeSizes(sizes) {
+    if (!Array.isArray(sizes)) return [];
+    return sizes.map((s) => {
+      if (typeof s === "number" || typeof s === "string") {
+        return { talla: s, unidades: 1 };
+      }
+      if (s && typeof s === "object") {
+        const u = Number(s.unidades);
+        return { talla: s.talla, unidades: isNaN(u) ? 1 : u };
+      }
+      return null;
+    }).filter((s) => s && s.talla != null && s.unidades > 0);
+  }
+  function normalizeProduct(p) {
+    if (!p || typeof p !== "object") return p;
+    return Object.assign({}, p, { sizes: normalizeSizes(p.sizes) });
+  }
+  const PRODUCTS = Array.isArray(window.PRODUCTOS) ? window.PRODUCTOS.map(normalizeProduct) : [];
 
   /* ==========================================================
      1) ESTILOS
@@ -345,6 +362,11 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   background: var(--bg-soft);
   padding: 4px 9px;
   border-radius: 999px;
+}
+.product-card .card-sizes {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
 }
 
 .empty {
@@ -950,12 +972,14 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
         thumbHTML = `<img src="${first ? first.src : ""}" alt="${p.name}" loading="lazy">`;
       }
 
+      const sizeText = (p.sizes || []).map((s) => s.talla).join(" · ");
       card.innerHTML = `
         <div class="thumb">${thumbHTML}</div>
         <div class="card-body">
           <span class="card-name">${p.name}</span>
           <span class="card-cat">${p.catLabel || ""}</span>
           <span class="card-tag">${p.tag || ""}</span>
+          ${sizeText ? `<span class="card-sizes">Talles: ${sizeText}</span>` : `<span class="card-sizes">Sin stock</span>`}
         </div>
       `;
       card.addEventListener("click", () => openProduct(p.id));
@@ -1009,6 +1033,11 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
       li.textContent = `${s.talla} (${s.unidades} ${s.unidades === 1 ? "UNIDAD" : "UNIDADES"})`;
       ul.appendChild(li);
     });
+    if (!(p.sizes || []).length) {
+      const li = document.createElement("li");
+      li.textContent = "Sin stock";
+      ul.appendChild(li);
+    }
 
     gallery = { items: productMedia(p), index: 0 };
     renderGallery();
