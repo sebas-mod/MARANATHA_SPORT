@@ -695,7 +695,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
         <li><a href="#" data-cat="remeras-sports">REMERAS SPORTS</a></li>
         <li><a href="#" data-cat="shorts">SHORTS</a></li>
         <li><a href="#" data-cat="conjuntos">CONJUNTOS</a></li>
-        <li><a href="#" data-cat="tendencia">PRODUCTOS TENDENCIA</a></li>
       </ul>
       <p class="drawer-foot">Catálogo MARANATHA SPORT</p>
     </nav>
@@ -884,8 +883,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     remeras: { title: "REMERAS", filter: "remeras" },
     "remeras-sports": { title: "REMERAS SPORTS", filter: "remeras-sports" },
     shorts: { title: "SHORTS", filter: "shorts" },
-    conjuntos: { title: "CONJUNTOS", filter: "conjuntos" },
-    tendencia: { title: "PRODUCTOS TENDENCIA", filter: "tendencia" }
+    conjuntos: { title: "CONJUNTOS", filter: "conjuntos" }
   };
 
   function setActiveLink(cat) {

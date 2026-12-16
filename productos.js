@@ -26,7 +26,7 @@
      ]
 
    CATEGORÍAS (campo "cat"):
-     "adulto" | "ninos" | "ojotas" | "remeras" | "remeras-sports" | "shorts" | "conjuntos" | "tendencia"
+     "adulto" | "ninos" | "ojotas" | "remeras" | "remeras-sports" | "shorts" | "conjuntos"
 
    Las imágenes de EJEMPLO de abajo son dibujos provisionales.
    Reemplaza cada { src: EJEMPLO["..."] } por tu foto o video.
@@ -1397,19 +1397,6 @@ window.PRODUCTOS = [
       { talla: "M", unidades: 1 },
       { talla: "L", unidades: 1 },
       { talla: "XL", unidades: 1 }
-    ]
-  },
-  {
-    id: "gorra-sport",
-    name: "GORRA SPORT",
-    cat: "tendencia",
-    catLabel: "Productos Tendencia",
-    tag: "Tendencia",
-    media: [
-      { src: EJEMPLO["gorra-sport"] }
-    ],
-    sizes: [
-      { talla: "Único", unidades: 4 }
     ]
   }
 ];
