@@ -894,23 +894,7 @@ window.PRODUCTOS = [
       { talla: 44, unidades: 1 }
     ]
   },
-  {
-    id: "remera-sport",
-    name: "REMERA SPORT",
-    cat: "remeras-sports",
-    catLabel: "Remeras sports",
-    tag: "Nueva",
-    media: [
-      { src: EJEMPLO["remera-sport"] }
-      // Remera sports: reemplaza EJEMPLO["remera-sport"] por la foto o URL
-    ],
-    sizes: [
-      { talla: "S", unidades: 1 },
-      { talla: "M", unidades: 1 },
-      { talla: "L", unidades: 1 },
-      { talla: "XL", unidades: 1 }
-    ]
-  },
+
   {
     id: "short-essentials-gris",
     name: "SHORT ESSENTIALS GRIS",
@@ -1166,8 +1150,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-arsenal",
     name: "CAMISETA ARSENAL",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/lRKpExlfeK.jpg" },
@@ -1185,8 +1169,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-manchester-united",
     name: "CAMISETA MANCHESTER UNITED",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/bvmhKlkUjB.jpg" },
@@ -1204,8 +1188,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-brasil",
     name: "CAMISETA BRASIL",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/N1xkMC1TGe.jpg" },
@@ -1225,8 +1209,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-colombia",
     name: "CAMISETA COLOMBIA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/7JaSvVN4VE.jpg" },
@@ -1242,8 +1226,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-peru",
     name: "CAMISETA PERÚ",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/xkgVThmaPx.jpg" },
@@ -1260,8 +1244,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-mexico",
     name: "CAMISETA MÉXICO",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/YXScopNCep.jpg" },
@@ -1279,8 +1263,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-juventus",
     name: "CAMISETA JUVENTUS",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/2hvVoc6cYz.jpg" },
@@ -1297,8 +1281,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-bayern",
     name: "CAMISETA BAYERN MÚNICH",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/WGilMqPUtf.jpg" },
@@ -1318,8 +1302,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-boca",
     name: "CAMISETA BOCA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/VEpkxQoGED.jpg" },
@@ -1336,8 +1320,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-real-madrid",
     name: "CAMISETA REAL MADRID",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/dhQbwa6qXz.jpg" },
@@ -1353,8 +1337,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-barcelona",
     name: "CAMISETA BARCELONA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/k1q9vpuwSZ.jpg" },
@@ -1370,8 +1354,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-francia",
     name: "CAMISETA FRANCIA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/WtoJh7G4v7.jpg" },
@@ -1387,8 +1371,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-paises-bajos",
     name: "CAMISETA PAÍSES BAJOS",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/bpMeDJAFY4.jpg" },
@@ -1404,8 +1388,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-espana",
     name: "CAMISETA ESPAÑA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/cFC3HpbwwZ.jpg" },
@@ -1421,8 +1405,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-italia",
     name: "CAMISETA ITALIA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/acJcPRMivI.jpg" },
@@ -1438,8 +1422,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-liverpool",
     name: "CAMISETA LIVERPOOL",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/KGX4upJt5T.jpg" }
@@ -1454,8 +1438,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-nigeria",
     name: "CAMISETA NIGERIA",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/WHxPQYcgLK.jpg" },
@@ -1473,8 +1457,8 @@ window.PRODUCTOS = [
   {
     id: "camiseta-portugal",
     name: "CAMISETA PORTUGAL",
-    cat: "futbol",
-    catLabel: "Fútbol",
+    cat: "remeras-sports",
+    catLabel: "Remeras Sports",
     tag: "Nueva",
     media: [
       { src: "https://cdn.zass.in/32pHNDd0NF.jpg" }

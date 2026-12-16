@@ -693,7 +693,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
         <li><a href="#" data-cat="g5">ZAPATILLAS G5</a></li>
         <li><a href="#" data-cat="ojotas">OJOTAS/SANDALIAS</a></li>
         <li><a href="#" data-cat="indumentaria">INDUMENTARIA</a></li>
-        <li><a href="#" data-cat="futbol">FÚTBOL</a></li>
         <li><a href="#" data-cat="remeras">REMERAS</a></li>
         <li><a href="#" data-cat="sports">SPORTS</a></li>
         <li><a href="#" data-cat="remeras-sports">REMERAS SPORTS</a></li>
@@ -887,7 +886,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     g5: { title: "ZAPATILLAS G5", filter: "g5" },
     ojotas: { title: "OJOTAS / SANDALIAS", filter: "ojotas" },
     indumentaria: { title: "INDUMENTARIA", filter: "indumentaria" },
-    futbol: { title: "CAMISETAS DE FÚTBOL", filter: "futbol" },
     remeras: { title: "REMERAS", filter: "remeras" },
     sports: { title: "SPORTS", filter: "sports" },
     "remeras-sports": { title: "REMERAS SPORTS", filter: "remeras-sports" },
