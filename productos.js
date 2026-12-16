@@ -26,7 +26,7 @@
      ]
 
    CATEGORÍAS (campo "cat"):
-     "adulto" | "ninos" | "g5" | "ojotas" | "indumentaria" | "remeras" | "sports" | "remeras-sports" | "shorts" | "conjuntos" | "tendencia"
+     "adulto" | "ninos" | "g5" | "ojotas" | "remeras" | "remeras-sports" | "shorts" | "conjuntos" | "tendencia"
 
    Las imágenes de EJEMPLO de abajo son dibujos provisionales.
    Reemplaza cada { src: EJEMPLO["..."] } por tu foto o video.
@@ -287,37 +287,6 @@ window.PRODUCTOS = [
       { talla: 37, unidades: 2 },
       { talla: 38, unidades: 2 },
       { talla: 39, unidades: 1 }
-    ]
-  },
-  {
-    id: "buzo-fleece",
-    name: "BUZO FLEECE",
-    cat: "indumentaria",
-    catLabel: "Indumentaria",
-    tag: "Disponible",
-    media: [
-      { src: EJEMPLO["buzo-fleece"] }
-    ],
-    sizes: [
-      { talla: "S", unidades: 2 },
-      { talla: "M", unidades: 3 },
-      { talla: "L", unidades: 2 },
-      { talla: "XL", unidades: 1 }
-    ]
-  },
-  {
-    id: "short-deportivo",
-    name: "SHORT DEPORTIVO",
-    cat: "indumentaria",
-    catLabel: "Indumentaria",
-    tag: "Disponible",
-    media: [
-      { src: EJEMPLO["short-deportivo"] }
-    ],
-    sizes: [
-      { talla: "S", unidades: 2 },
-      { talla: "M", unidades: 2 },
-      { talla: "L", unidades: 2 }
     ]
   },
   {
@@ -857,29 +826,6 @@ window.PRODUCTOS = [
       { src: "https://cdn.zass.in/dewCToRGTu.jpg" },
       { src: "https://cdn.zass.in/h0JKkDiS9H.jpg" },
       { src: "https://cdn.zass.in/gntN2VoLe3.jpg" }
-    ],
-    sizes: [
-      { talla: 35, unidades: 1 },
-      { talla: 36, unidades: 1 },
-      { talla: 37, unidades: 1 },
-      { talla: 38, unidades: 1 },
-      { talla: 39, unidades: 1 },
-      { talla: 40, unidades: 1 },
-      { talla: 41, unidades: 1 },
-      { talla: 42, unidades: 1 },
-      { talla: 43, unidades: 1 },
-      { talla: 44, unidades: 1 }
-    ]
-  },
-  {
-    id: "zapatilla-sport",
-    name: "ZAPATILLA SPORT",
-    cat: "sports",
-    catLabel: "Sports",
-    tag: "Nueva",
-    media: [
-      { src: EJEMPLO["retro-azul"] }
-      // Sports: reemplaza EJEMPLO["retro-azul"] por la foto o URL
     ],
     sizes: [
       { talla: 35, unidades: 1 },
