@@ -690,7 +690,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
             <li><a href="#" data-cat="tabla">TABLA DE TALLES</a></li>
           </ul>
         </li>
-        <li><a href="#" data-cat="g5">ZAPATILLAS G5</a></li>
         <li><a href="#" data-cat="ojotas">OJOTAS/SANDALIAS</a></li>
         <li><a href="#" data-cat="remeras">REMERAS</a></li>
         <li><a href="#" data-cat="remeras-sports">REMERAS SPORTS</a></li>
@@ -881,7 +880,6 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
     inicio: { title: "MARANATHA SPORT", filter: null },
     adulto: { title: "BRASILERAS DE ADULTO", filter: "adulto" },
     ninos: { title: "BRASILERAS DE NIÑOS", filter: "ninos" },
-    g5: { title: "ZAPATILLAS G5", filter: "g5" },
     ojotas: { title: "OJOTAS / SANDALIAS", filter: "ojotas" },
     remeras: { title: "REMERAS", filter: "remeras" },
     "remeras-sports": { title: "REMERAS SPORTS", filter: "remeras-sports" },

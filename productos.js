@@ -26,7 +26,7 @@
      ]
 
    CATEGORÍAS (campo "cat"):
-     "adulto" | "ninos" | "g5" | "ojotas" | "remeras" | "remeras-sports" | "shorts" | "conjuntos" | "tendencia"
+     "adulto" | "ninos" | "ojotas" | "remeras" | "remeras-sports" | "shorts" | "conjuntos" | "tendencia"
 
    Las imágenes de EJEMPLO de abajo son dibujos provisionales.
    Reemplaza cada { src: EJEMPLO["..."] } por tu foto o video.
@@ -254,23 +254,6 @@ window.PRODUCTOS = [
     ]
   },
 
-  {
-    id: "g5-runner",
-    name: "G5 RUNNER",
-    cat: "g5",
-    catLabel: "Zapatillas G5",
-    tag: "Nuevo",
-    media: [
-      { src: EJEMPLO["g5-runner"] }
-    ],
-    sizes: [
-      { talla: 36, unidades: 1 },
-      { talla: 37, unidades: 2 },
-      { talla: 38, unidades: 2 },
-      { talla: 39, unidades: 1 },
-      { talla: 40, unidades: 1 }
-    ]
-  },
   {
     id: "ojota-playera",
     name: "OJOTA PLAYERA",
