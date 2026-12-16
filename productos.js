@@ -438,6 +438,349 @@ window.PRODUCTOS = [
     ]
   },
   {
+    id: "remera-essentials-negra",
+    name: "REMERA ESSENTIALS NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/oqGKRSa5y4.jpg" },
+      { src: "https://cdn.zass.in/XZRTdbq6OD.jpg" },
+      { src: "https://cdn.zass.in/LaHyHzO8Jj.jpg" },
+      { src: "https://cdn.zass.in/xjF1rutUAE.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-blanca",
+    name: "REMERA ESSENTIALS BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/YZApaWiibq.jpg" },
+      { src: "https://cdn.zass.in/jYgPuo66Vd.jpg" },
+      { src: "https://cdn.zass.in/gixe9ZOlP2.jpg" },
+      { src: "https://cdn.zass.in/97tk6PNLpj.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-gris",
+    name: "REMERA ESSENTIALS GRIS",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/Rj3cJn8kwV.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-lakers-blanca",
+    name: "REMERA ESSENTIALS LAKERS BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/010BLcfVB2.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-lakers-negra",
+    name: "REMERA ESSENTIALS LAKERS NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/zUPWsT3Mec.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-white-sox-negra",
+    name: "REMERA ESSENTIALS WHITE SOX NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/u3rQCLkCXP.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-white-sox-blanca",
+    name: "REMERA ESSENTIALS WHITE SOX BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/ykLo8IKCzM.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-white-sox-gris",
+    name: "REMERA ESSENTIALS WHITE SOX GRIS",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/8oihG0YZrv.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-celtics-negra",
+    name: "REMERA ESSENTIALS CELTICS NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/VzVIr6QFRu.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-celtics-blanca",
+    name: "REMERA ESSENTIALS CELTICS BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/bcTFEgyEWn.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-chicago-blanca",
+    name: "REMERA ESSENTIALS CHICAGO BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/ZmgV8Rh5LL.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-chicago-negra",
+    name: "REMERA ESSENTIALS CHICAGO NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/9Cp4GlCvaa.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-new-york-negra",
+    name: "REMERA ESSENTIALS NEW YORK NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/2s5bKQb6b2.jpg" },
+      { src: "https://cdn.zass.in/CYGrZhP6Og.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-new-york-blanca",
+    name: "REMERA ESSENTIALS NEW YORK BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/FUezq1DlDH.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-spurs-blanca",
+    name: "REMERA ESSENTIALS SPURS BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/tO5zyNZmZ0.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-spurs-gris",
+    name: "REMERA ESSENTIALS SPURS GRIS",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/c46pmXWeLA.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-yankees-negra",
+    name: "REMERA ESSENTIALS YANKEES NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/UooRymR5zm.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-yankees-blanca",
+    name: "REMERA ESSENTIALS YANKEES BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/sHbZ60zxQO.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-chicago-script-blanca",
+    name: "REMERA ESSENTIALS CHICAGO SCRIPT BLANCA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/eJmfD8g7BW.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-chicago-script-gris",
+    name: "REMERA ESSENTIALS CHICAGO SCRIPT GRIS",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/DawqgCMV9m.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "remera-essentials-chicago-script-negra",
+    name: "REMERA ESSENTIALS CHICAGO SCRIPT NEGRA",
+    cat: "remeras",
+    catLabel: "Remeras",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/TJvkykIEZ0.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
     id: "adilette-premium-negra",
     name: "ADILETTE CALIDAD SUPER PREMIUM NEGRA",
     cat: "ojotas",
@@ -569,14 +912,232 @@ window.PRODUCTOS = [
     ]
   },
   {
-    id: "short-sport",
-    name: "SHORT SPORT",
+    id: "short-essentials-gris",
+    name: "SHORT ESSENTIALS GRIS",
     cat: "shorts",
     catLabel: "Shorts",
     tag: "Nueva",
     media: [
-      { src: EJEMPLO["short-sport"] }
-      // Short: reemplaza EJEMPLO["short-sport"] por la foto o URL
+      { src: "https://cdn.zass.in/IKAp4we3KH.jpg" },
+      { src: "https://cdn.zass.in/jVmtROXmgD.jpg" },
+      { src: "https://cdn.zass.in/xxuKSXmTBF.jpg" },
+      { src: "https://cdn.zass.in/Y3nm8PPgDv.jpg" },
+      { src: "https://cdn.zass.in/aluWoy4ZiY.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-essentials-beige",
+    name: "SHORT ESSENTIALS BEIGE",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/lYkOFebbNz.jpg" },
+      { src: "https://cdn.zass.in/qQPOK1Mwqp.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-jordan-negro-celeste",
+    name: "SHORT JORDAN NEGRO CELESTE",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/Ng1HaUHBrR.jpg" },
+      { src: "https://cdn.zass.in/OCKnrr6hgu.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-jordan-negro-blanco",
+    name: "SHORT JORDAN NEGRO BLANCO",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/hOKwTS5R0P.jpg" },
+      { src: "https://cdn.zass.in/GjEewwdo8P.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-nike-azul",
+    name: "SHORT NIKE AZUL MARINO",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/cUjvHGWcQ9.jpg" },
+      { src: "https://cdn.zass.in/e6cIyst8rc.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-usa",
+    name: "SHORT NIKE USA AZUL",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/ciKY93dAmg.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-barcelona",
+    name: "SHORT BARCELONA",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/OXXRqBvwuf.jpg" },
+      { src: "https://cdn.zass.in/wJH1oeQMow.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-boca",
+    name: "SHORT BOCA",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/fNVizOvXkH.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-arsenal",
+    name: "SHORT ARSENAL",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/o1yRZbxd9K.jpg" },
+      { src: "https://cdn.zass.in/rSFRRJqq3J.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-espana",
+    name: "SHORT ESPAÑA",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/I4zFpVx3h8.jpg" },
+      { src: "https://cdn.zass.in/n3aYScM4tB.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-francia",
+    name: "SHORT FRANCIA",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/VNDiUt27My.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-mexico",
+    name: "SHORT MÉXICO",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/pSznDmoKrL.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-alemania",
+    name: "SHORT ALEMANIA",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/GkGdE32Doh.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "short-paises-bajos",
+    name: "SHORT PAÍSES BAJOS",
+    cat: "shorts",
+    catLabel: "Shorts",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/MDG8U0KJl0.jpg" }
     ],
     sizes: [
       { talla: "S", unidades: 1 },
@@ -594,6 +1155,329 @@ window.PRODUCTOS = [
     media: [
       { src: EJEMPLO["conjunto-sport"] }
       // Conjunto: reemplaza EJEMPLO["conjunto-sport"] por la foto o URL
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-arsenal",
+    name: "CAMISETA ARSENAL",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/lRKpExlfeK.jpg" },
+      { src: "https://cdn.zass.in/cH6xQF5fQp.jpg" },
+      { src: "https://cdn.zass.in/MntDXNaNzk.jpg" },
+      { src: "https://cdn.zass.in/KFW2eGYNzh.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-manchester-united",
+    name: "CAMISETA MANCHESTER UNITED",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/bvmhKlkUjB.jpg" },
+      { src: "https://cdn.zass.in/fC0tMASAO9.jpg" },
+      { src: "https://cdn.zass.in/MSmtUec0D1.jpg" },
+      { src: "https://cdn.zass.in/ft2gu5cXGt.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-brasil",
+    name: "CAMISETA BRASIL",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/N1xkMC1TGe.jpg" },
+      { src: "https://cdn.zass.in/4QHopIHaUP.jpg" },
+      { src: "https://cdn.zass.in/46t648GJEi.jpg" },
+      { src: "https://cdn.zass.in/YPQDqOPNe4.jpg" },
+      { src: "https://cdn.zass.in/rJOmWP2wqH.jpg" },
+      { src: "https://cdn.zass.in/nPoeRzTulA.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-colombia",
+    name: "CAMISETA COLOMBIA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/7JaSvVN4VE.jpg" },
+      { src: "https://cdn.zass.in/uaK7mZpfNQ.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-peru",
+    name: "CAMISETA PERÚ",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/xkgVThmaPx.jpg" },
+      { src: "https://cdn.zass.in/QFtxWeNaiR.jpg" },
+      { src: "https://cdn.zass.in/qpJ4ohrpWW.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-mexico",
+    name: "CAMISETA MÉXICO",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/YXScopNCep.jpg" },
+      { src: "https://cdn.zass.in/gCpxXnxN1a.jpg" },
+      { src: "https://cdn.zass.in/Gruo8txoPL.jpg" },
+      { src: "https://cdn.zass.in/qRCNof9IPo.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-juventus",
+    name: "CAMISETA JUVENTUS",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/2hvVoc6cYz.jpg" },
+      { src: "https://cdn.zass.in/v6zqg8VuGE.jpg" },
+      { src: "https://cdn.zass.in/ptbTgE6pIy.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-bayern",
+    name: "CAMISETA BAYERN MÚNICH",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/WGilMqPUtf.jpg" },
+      { src: "https://cdn.zass.in/8SyS2BbPM1.jpg" },
+      { src: "https://cdn.zass.in/cjM4J8M94m.jpg" },
+      { src: "https://cdn.zass.in/2dxTzFAmpv.jpg" },
+      { src: "https://cdn.zass.in/mXHndUQBuN.jpg" },
+      { src: "https://cdn.zass.in/RgmysDCNKo.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-boca",
+    name: "CAMISETA BOCA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/VEpkxQoGED.jpg" },
+      { src: "https://cdn.zass.in/aaDQloQGtI.jpg" },
+      { src: "https://cdn.zass.in/WDoQgjdIyA.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-real-madrid",
+    name: "CAMISETA REAL MADRID",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/dhQbwa6qXz.jpg" },
+      { src: "https://cdn.zass.in/WHMwRE6VwG.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-barcelona",
+    name: "CAMISETA BARCELONA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/k1q9vpuwSZ.jpg" },
+      { src: "https://cdn.zass.in/Tqecl3bzyB.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-francia",
+    name: "CAMISETA FRANCIA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/WtoJh7G4v7.jpg" },
+      { src: "https://cdn.zass.in/LmLLcliXNJ.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-paises-bajos",
+    name: "CAMISETA PAÍSES BAJOS",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/bpMeDJAFY4.jpg" },
+      { src: "https://cdn.zass.in/irVmNuED5j.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-espana",
+    name: "CAMISETA ESPAÑA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/cFC3HpbwwZ.jpg" },
+      { src: "https://cdn.zass.in/7PgZWdnxFv.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-italia",
+    name: "CAMISETA ITALIA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/acJcPRMivI.jpg" },
+      { src: "https://cdn.zass.in/TJrGyBrZmV.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-liverpool",
+    name: "CAMISETA LIVERPOOL",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/KGX4upJt5T.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-nigeria",
+    name: "CAMISETA NIGERIA",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/WHxPQYcgLK.jpg" },
+      { src: "https://cdn.zass.in/CAPRM1uqLA.jpg" },
+      { src: "https://cdn.zass.in/2KkpFZMfHm.jpg" },
+      { src: "https://cdn.zass.in/yPSon6sRSR.jpg" }
+    ],
+    sizes: [
+      { talla: "S", unidades: 1 },
+      { talla: "M", unidades: 1 },
+      { talla: "L", unidades: 1 },
+      { talla: "XL", unidades: 1 }
+    ]
+  },
+  {
+    id: "camiseta-portugal",
+    name: "CAMISETA PORTUGAL",
+    cat: "futbol",
+    catLabel: "Fútbol",
+    tag: "Nueva",
+    media: [
+      { src: "https://cdn.zass.in/32pHNDd0NF.jpg" }
     ],
     sizes: [
       { talla: "S", unidades: 1 },
